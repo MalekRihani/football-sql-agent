@@ -1,0 +1,4 @@
+data_cache/
+football.db
+__pycache__/
+.env
